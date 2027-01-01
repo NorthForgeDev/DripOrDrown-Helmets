@@ -1,0 +1,943 @@
+{
+ "h_6b47_cover": {
+  "clone": "5aa7cfc0e5b5b00015693143",
+  "name": "6B47 Ratnik-BSh helmet (EMR cover)",
+  "bundle": "assets/content/items/equipment/helmet_6b47covered/item_equipment_helmet_6b47covered.bundle",
+  "has": [
+   "emr"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "helmet_6B47_cover_[Albedo]"
+  ],
+  "cut": "(EMR cover)",
+  "put": "(Cover, {})"
+ },
+ "h_6b47": {
+  "clone": "5a7c4850e899ef00150be885",
+  "name": "6B47 Ratnik-BSh helmet (Olive Drab)",
+  "bundle": "assets/content/items/equipment/helmet_6b47/item_equipment_helmet_6b47.bundle",
+  "has": [
+   "olive_drab"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "helmet_ratnik_6B47_LOD0_diff"
+  ],
+  "cut": "(Olive Drab)",
+  "put": "({})"
+ },
+ "h_airframe_mlok": {
+  "clone": "69cd423343c6b278a2076cca",
+  "name": "Crye Precision AirFrame M-LOK helmet (Black)",
+  "bundle": "assets/content/items/equipment/helmet_crye_airframe_mlok/item_equipment_helmet_crye_airframe_mlok_black_bp03.bundle",
+  "has": [
+   "black"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_helmet_crye_airframe_mlok_LOD0_diff_black",
+   "item_equipment_helmet_crye_airframe_mlok_rail_shroud_LOD0_diff_black",
+   "item_equipment_helmet_crye_airframe_mlok_velcro_LOD0_diff_black"
+  ],
+  "cut": "(Black)",
+  "put": "({})"
+ },
+ "h_airframe": {
+  "clone": "5c17a7ed2e2216152142459c",
+  "name": "Crye Precision AirFrame helmet (Tan)",
+  "bundle": "assets/content/items/equipment/helmet_crye_airframe/item_equipment_helmet_crye_airframe_tan.bundle",
+  "has": [
+   "olive_drab"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "helmet_crye_airframe_LOD0_diff_tan",
+   "helmet_crye_airframe_rail_shroud_LOD0_diff_tan",
+   "helmet_crye_airframe_velcro_LOD0_diff_tan"
+  ],
+  "cut": "(Tan)",
+  "put": "({})"
+ },
+ "h_da_bastion": {
+  "clone": "5ea17ca01412a1425304d1c0",
+  "name": "Diamond Age Bastion helmet (Black)",
+  "bundle": "assets/content/items/equipment/helmet_diamond_age_bastion/item_equipment_helmet_diamond_age_bastion.bundle",
+  "has": [
+   "black"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_helmet_diamond_age_bastion_d",
+   "item_equipment_helmet_diamond_age_bastion_shroud_LOD0_diff"
+  ],
+  "cut": "(Black)",
+  "put": "({})"
+ },
+ "h_caiman": {
+  "clone": "5f60b34a41e30a4ab12a6947",
+  "name": "Galvion Caiman Hybrid helmet (Grey)",
+  "bundle": "assets/content/items/equipment/helmet_galvion_caiman/item_equipment_helmet_galvion_caiman.bundle",
+  "has": [
+   "wolf_gray",
+   "multicam"
+  ],
+  "make": [
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "helmet_galvion_caiman_rail_d",
+   "helmet_galvion_caiman_shroud_d",
+   "item_equipment_helmet_galvion_caiman_d"
+  ],
+  "cut": "(Grey)",
+  "put": "({})"
+ },
+ "h_ulach": {
+  "clone": "5b40e2bc5acfc40016388216",
+  "name": "HighCom Striker ULACH IIIA helmet (Desert Tan)",
+  "bundle": "assets/content/items/equipment/helmet_ulach/item_equipment_helmet_ulach_coyote.bundle",
+  "has": [
+   "black"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_helmet_ULACH_coyote_d"
+  ],
+  "cut": "(Desert Tan)",
+  "put": "({})"
+ },
+ "h_fast": {
+  "clone": "5ac8d6885acfc400180ae7b0",
+  "name": "Ops-Core FAST MT Super High Cut helmet (Urban Tan)",
+  "bundle": "assets/content/items/equipment/helmet_opscore_fast/item_equipment_helmet_opscore_fast_tan.bundle",
+  "has": [
+   "black"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "helmet_ops_core_fast_LOD0_diff",
+   "helmet_ops_core_fast_arcs_rails_LOD0_diff"
+  ],
+  "cut": "(Urban Tan)",
+  "put": "({})"
+ },
+ "h_exfil": {
+  "clone": "5e01ef6886f77445f643baa4",
+  "name": "Team Wendy EXFIL Ballistic Helmet (Coyote Brown)",
+  "bundle": "assets/content/items/equipment/helmet_team_wendy_exfil/item_equipment_helmet_team_wendy_exfil_coyote.bundle",
+  "has": [
+   "coyote"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "helmet_twexfil_coyote_d",
+   "helmet_twexfil_rail3_coyote_d",
+   "helmet_twexfil_shroud_coyote_d"
+  ],
+  "cut": "(Coyote Brown)",
+  "put": "(Rail 3.0, {})"
+ },
+ "h_exfil_b": {
+  "clone": "5e00c1ad86f774747333222c",
+  "name": "Team Wendy EXFIL Ballistic Helmet (Black)",
+  "bundle": "assets/content/items/equipment/helmet_team_wendy_exfil/item_equipment_helmet_team_wendy_exfil_black.bundle",
+  "has": [
+   "black",
+   "multicam"
+  ],
+  "make": [
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "helmet_twexfil_black_d",
+   "helmet_twexfil_rail2_black_d",
+   "helmet_twexfil_shroud_black_d"
+  ],
+  "cut": "(Black)",
+  "put": "(Rail 2.0, {})"
+ },
+ "h_bac_bastion": {
+  "clone": "66b5f661af44ca0014063c05",
+  "name": "Ballistic Armor Co. Bastion helmet (OD Green)",
+  "bundle": "assets/content/items/equipment/helmet_bastion/item_equipment_helmet_bastion_olive.bundle",
+  "has": [
+   "black",
+   "multicam",
+   "olive_drab"
+  ],
+  "make": [
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "coyote",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "Helmet_bastion_olive_D",
+   "Helmet_bastion_velcro_olive_D"
+  ],
+  "cut": "(OD Green)",
+  "put": "({})"
+ },
+ "h_neosteel": {
+  "clone": "65709d2d21b9f815e208ff95",
+  "name": "Diamond Age NeoSteel High Cut helmet (Black)",
+  "bundle": "assets/content/items/equipment/helmet_neosteel/item_equipment_helmet_neosteel.bundle",
+  "has": [
+   "black"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "helmet_neosteel_d"
+  ],
+  "cut": "(Black)",
+  "put": "({})"
+ },
+ "h_novasteel": {
+  "clone": "6a83392e992762b7bf08ffb8",
+  "name": "Diamond Age NovaSteel helmet (Olive Drab)",
+  "bundle": "assets/content/items/equipment/helmet_neosteel/item_equipment_helmet_neosteel_gen2_od_bp_04.bundle",
+  "has": [
+   "olive_drab"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "Item_equipment_helmet_neosteel_gen2_od_bp_04_D"
+  ],
+  "cut": "(Olive Drab)",
+  "put": "({})"
+ },
+ "h_achhc": {
+  "clone": "69c26fa8add25b3623091e89",
+  "name": "HighCom Striker ACHHC IIIA helmet (Coyote Brown)",
+  "bundle": "assets/content/items/equipment/item_equipment_helmet_achhc_coyote_bp03/item_equipment_helmet_achhc_coyote_bp03.bundle",
+  "has": [
+   "black",
+   "coyote",
+   "olive_drab"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "Item_equipment_helmet_ACHHC_coyote_bp03_D"
+  ],
+  "cut": "(Coyote Brown)",
+  "put": "({})"
+ },
+ "h_lshz": {
+  "clone": "5b432d215acfc4771e1c6624",
+  "name": "LShZ lightweight helmet (Olive Drab)",
+  "bundle": "assets/content/items/equipment/helmet_lshz/item_equipment_helmet_lshz.bundle",
+  "has": [
+   "olive_drab"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_helmet_LSHZ_d"
+  ],
+  "cut": "(Olive Drab)",
+  "put": "({})"
+ },
+ "h_tor2": {
+  "clone": "65719f0775149d62ce0a670b",
+  "name": "NPP KlASS Tor-2 helmet (Olive Drab)",
+  "bundle": "assets/content/items/equipment/helmet_tor_2/item_equipment_helmet_tor_2.bundle",
+  "has": [
+   "olive_drab"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "helmet_tor_2_d"
+  ],
+  "cut": "(Olive Drab)",
+  "put": "({})"
+ },
+ "h_mich2001": {
+  "clone": "5d5e7d28a4b936645d161203",
+  "name": "MSA ACH TC-2001 MICH Series helmet (Olive Drab)",
+  "bundle": "assets/content/items/equipment/helmet_mich2001/item_equipment_helmet_mich2001_od.bundle",
+  "has": [
+   "olive_drab"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_helmet_mich2001_od_LOD0_diff"
+  ],
+  "cut": "(Olive Drab)",
+  "put": "({})"
+ },
+ "h_mich2002": {
+  "clone": "5d5e9c74a4b9364855191c40",
+  "name": "MSA ACH TC-2002 MICH Series helmet (Olive Drab)",
+  "bundle": "assets/content/items/equipment/helmet_mich2002/item_equipment_helmet_mich2002_od.bundle",
+  "has": [
+   "olive_drab"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_helmet_mich2002_od_LOD0_diff"
+  ],
+  "cut": "(Olive Drab)",
+  "put": "({})"
+ },
+ "h_tc800": {
+  "clone": "5e4bfc1586f774264f7582d3",
+  "name": "MSA Gallet TC 800 High Cut combat helmet (Black)",
+  "bundle": "assets/content/items/equipment/helmet_tc800/item_equipment_helmet_tc800.bundle",
+  "has": [
+   "black"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "helmet_msa_nvg_d",
+   "helmet_msa_sidemount_d",
+   "helmet_tc800_d"
+  ],
+  "cut": "(Black)",
+  "put": "({})"
+ },
+ "h_flux": {
+  "clone": "6759655674aa5e0825040d62",
+  "name": "MTEK FLUX Ballistic helmet (Olive Drab)",
+  "bundle": "assets/content/items/equipment/helmet_flux/item_equipment_helmet_flux.bundle",
+  "has": [
+   "olive_drab"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "Item_equipment_flux_helmet_d",
+   "Item_equipment_flux_helmet_velcro_d"
+  ],
+  "cut": "(Olive Drab)",
+  "put": "({})"
+ },
+ "h_strike": {
+  "clone": "67597ceea35600b4c10cea86",
+  "name": "MTEK STRIKE Ballistic helmet (Coyote)",
+  "bundle": "assets/content/items/equipment/helmet_strike_ballistic/item_equipment_helmet_strike_ballistic_coyote.bundle",
+  "has": [
+   "coyote"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "Item_equipment_strike_ballistic_helmet_coyote_D",
+   "Item_equipment_strike_ballistic_helmet_velcro_D"
+  ],
+  "cut": "(Coyote)",
+  "put": "({})"
+ },
+ "h_hjelm": {
+  "clone": "61bca7cda0eae612383adf57",
+  "name": "NFM HJELM helmet (Hellhound Grey)",
+  "bundle": "assets/content/items/equipment/helmet_nfm_hjelm/item_equipment_helmet_nfm_hjelm.bundle",
+  "has": [
+   "wolf_gray"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "helmet_nfm_hjelm_d"
+  ],
+  "cut": "(Hellhound Grey)",
+  "put": "({})"
+ },
+ "p_airframe_chops": {
+  "clone": "69cbd33bc293038df7002951",
+  "name": "Crye Precision AirFrame Chops (OD Green)",
+  "bundle": "assets/content/items/equipment/helmet_crye_airframe_chops/item_equipment_helmet_crye_airframe_chops_olive_drab_green.bundle",
+  "has": [
+   "black",
+   "multicam",
+   "olive_drab"
+  ],
+  "make": [
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "coyote",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_helmet_crye_airframe_chops_olive_drab_green_LOD0_diff"
+  ],
+  "cut": "(OD Green)",
+  "put": "({})"
+ },
+ "p_airframe_ears": {
+  "clone": "69cbd346d0e5ec2c8a0429c2",
+  "name": "Crye Precision AirFrame Ears (OD Green)",
+  "bundle": "assets/content/items/equipment/helmet_crye_airframe_chops/item_equipment_helmet_crye_airframe_ears_olive_drab_green.bundle",
+  "has": [
+   "black",
+   "multicam",
+   "olive_drab",
+   "coyote"
+  ],
+  "make": [
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_helmet_crye_airframe_chops_olive_drab_green_LOD0_diff"
+  ],
+  "cut": "(OD Green)",
+  "put": "({})"
+ },
+ "p_da_plate": {
+  "clone": "5ea18c84ecf1982c7712d9a2",
+  "name": "Diamond Age Bastion helmet armor plate",
+  "bundle": "assets/content/items/equipment/helmet_diamond_age_bastion_shield/item_equipment_helmet_diamond_age_bastion_shield.bundle",
+  "has": [],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_helmet_diamond_age_bastion_shield_back_LOD0_diff",
+   "item_equipment_helmet_diamond_age_bastion_shield_front_LOD0_diff",
+   "item_equipment_helmet_diamond_age_bastion_shield_shroud_d",
+   "item_equipment_helmet_diamond_age_bastion_shield_side_LOD0_diff"
+  ],
+  "cut": "",
+  "put": "({})"
+ },
+ "p_caiman_applique": {
+  "clone": "5f60b85bbdb8e27dee3dc985",
+  "name": "Galvion Caiman Hybrid Ballistic Applique",
+  "bundle": "assets/content/items/equipment/helmet_galvion_applique/item_equipment_helmet_galvion_applique.bundle",
+  "has": [
+   "wolf_gray",
+   "multicam"
+  ],
+  "make": [
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_helmet_galvion_applique_d"
+  ],
+  "cut": "",
+  "put": "({})"
+ },
+ "p_caiman_mandible": {
+  "clone": "5f60c076f2bcbb675b00dac2",
+  "name": "Galvion Caiman Hybrid Ballistic Mandible Guard",
+  "bundle": "assets/content/items/equipment/helmet_galvion_mandible/item_equipment_helmet_galvion_mandible.bundle",
+  "has": [
+   "black",
+   "multicam"
+  ],
+  "make": [
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_helmet_galvion_mandible_d"
+  ],
+  "cut": "",
+  "put": "({})"
+ },
+ "p_fast_gunsight": {
+  "clone": "5a16ba61fcdbcb098008728a",
+  "name": "Ops-Core FAST Gunsight Mandible",
+  "bundle": "assets/content/items/equipment/helmet_opscore_fast_side_armor/item_equipment_helmet_opscore_fast_gunsight_mandible.bundle",
+  "has": [],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "helmet_ops_core_fast_side_armor_LOD0_diff_black"
+  ],
+  "cut": "",
+  "put": "({})"
+ },
+ "p_fast_side": {
+  "clone": "5a16badafcdbcb001865f72d",
+  "name": "Ops-Core FAST Side Armor",
+  "bundle": "assets/content/items/equipment/helmet_opscore_fast_side_armor/item_equipment_helmet_opscore_fast_side_armor.bundle",
+  "has": [],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "helmet_ops_core_fast_side_armor_LOD0_diff_black"
+  ],
+  "cut": "",
+  "put": "({})"
+ },
+ "p_exfil_mandible": {
+  "clone": "6a834d286cfa76129a0923b8",
+  "name": "Team Wendy EXFIL Ballistic Mandible (Coyote Brown)",
+  "bundle": "assets/content/items/equipment/helmet_team_wendy_exfil_mandible/item_equipment_helmet_exfil_mandible_coyote_bp_04.bundle",
+  "has": [
+   "black",
+   "coyote",
+   "multicam"
+  ],
+  "make": [
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "Item_equipment_helmet_exfil_mandible_bp_04_Coyote_Brown_D"
+  ],
+  "cut": "(Coyote Brown)",
+  "put": "({})"
+ },
+ "p_exfil_ears": {
+  "clone": "5e01f31d86f77465cf261343",
+  "name": "Team Wendy EXFIL Ear Covers (Coyote Brown)",
+  "bundle": "assets/content/items/equipment/helmet_team_wendy_exfil_ear_covers/helmet_team_wendy_exfil_ear_covers_coyote.bundle",
+  "has": [
+   "black",
+   "coyote"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "helmet_twexfil_ear_coyote_d"
+  ],
+  "cut": "(Coyote Brown)",
+  "put": "({})"
+ },
+ "p_exfil_cover": {
+  "clone": "6a835600c0378ed820059151",
+  "name": "Team Wendy EXFIL helmet cover (Wolf Gray)",
+  "bundle": "assets/content/items/equipment/helmet_team_wendy_exfil_cover/item_equipment_helmet_exfil_cover_grey_bp_04.bundle",
+  "has": [
+   "wolf_gray"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_helmet_exfil_cover_grey_bp_04_d"
+  ],
+  "cut": "(Wolf Gray)",
+  "put": "(Rail 3.0, {})"
+ },
+ "p_exfil_cover_b": {
+  "clone": "6a8355f08ce81861440b6ec1",
+  "name": "Team Wendy EXFIL helmet cover (MultiCam)",
+  "bundle": "assets/content/items/equipment/helmet_team_wendy_exfil_cover/item_equipment_helmet_exfil_cover_multicam_bp_04.bundle",
+  "has": [
+   "multicam",
+   "multicam_black"
+  ],
+  "make": [
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_helmet_exfil_cover_multicam_bp_04_d"
+  ],
+  "cut": "(MultiCam)",
+  "put": "(Rail 2.0, {})"
+ },
+ "p_neosteel_mandible": {
+  "clone": "6570a88c8f221f3b210353b7",
+  "name": "Diamond Age NeoSteel helmet ballistic mandible",
+  "bundle": "assets/content/items/equipment/helmet_neosteel_mandible/item_equipment_helmet_neosteel_mandible.bundle",
+  "has": [
+   "black"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "helmet_neosteel_mandible_d"
+  ],
+  "cut": "",
+  "put": "({})"
+ },
+ "p_nova_aventail": {
+  "clone": "6a8338c851cfbe231b091a1b",
+  "name": "Diamond Age NovaSteel Aventail",
+  "bundle": "assets/content/items/equipment/helmet_neosteel_aventail/item_equipment_helmet_neosteel_gen2_aventail_bp_04.bundle",
+  "has": [
+   "black"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "Item_equipment_helmet_neosteel_gen2_aventail_bp_04_D"
+  ],
+  "cut": "",
+  "put": "({})"
+ },
+ "p_nova_mandible": {
+  "clone": "6a8338846a6ba231700536db",
+  "name": "Diamond Age NovaSteel Flip Ballistic Mandible (Olive Drab)",
+  "bundle": "assets/content/items/equipment/helmet_neosteel_mandible/item_equipment_helmet_neosteel_gen2_mandible_od_bp_04.bundle",
+  "has": [
+   "olive_drab"
+  ],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "Item_equipment_helmet_neosteel_gen2_mandible_od_bp_04_D"
+  ],
+  "cut": "(Olive Drab)",
+  "put": "({})"
+ },
+ "p_slaap": {
+  "clone": "5c0e66e2d174af02a96252f4",
+  "name": "Velocity Systems SLAAP Plate (Tan)",
+  "bundle": "assets/content/items/equipment/helmet_gentex_slaap/item_equipment_helmet_gentex_slaap_tan.bundle",
+  "has": [],
+  "make": [
+   "multicam",
+   "multicam_black",
+   "woodland",
+   "ranger_green",
+   "olive_drab",
+   "coyote",
+   "black",
+   "wolf_gray",
+   "emr",
+   "flora",
+   "atacs_fg"
+  ],
+  "color_textures": [
+   "item_equipment_helmet_gentex_slaap_LOD0_diff_tan"
+  ],
+  "cut": "(Tan)",
+  "put": "({})"
+ }
+}

@@ -1,0 +1,8 @@
+<Project>
+  <!-- local.props (not in the repo) can set WorkFolder, where bin and obj go -->
+  <Import Project="../local.props" Condition="Exists('../local.props')" />
+  <PropertyGroup>
+    <WorkFolder Condition="'$(WorkFolder)' == ''">$(MSBuildThisFileDirectory)../</WorkFolder>
+    <BaseIntermediateOutputPath>$(WorkFolder)obj/</BaseIntermediateOutputPath>
+  </PropertyGroup>
+</Project>

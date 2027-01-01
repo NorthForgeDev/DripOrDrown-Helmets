@@ -1,0 +1,16 @@
+# your own folders
+local.json
+local.props
+# everything made by the tools. Never commit the exports: they are the game's own files
+/export/
+/textures/
+/renders/
+/pkg/
+bin/
+obj/
+__pycache__/
+*.obj
+*.bundle
+*.dll
+*.zip
+*.7z
